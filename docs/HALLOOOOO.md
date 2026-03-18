@@ -6,7 +6,7 @@ ___
 
 Из рекомендаций:
 # [Happ](https://www.happ.su/main) - самая простая
-# [FlClashX](https://github.com/pluralplay/FlClashX) - выглядит прикольно..
+# ~~[FlClashX](https://github.com/pluralplay/FlClashX) - выглядит прикольно..~~ НЕ РАБОТАЕТ БЛЯ
 # [Throne](https://github.com/throneproj/Throne) - сам пользуюсь
 
-Остальное проверяйте сами, но они работать будут.
+Остальное проверяйте сами С МЕТКОЙ XRAY, работать должно
